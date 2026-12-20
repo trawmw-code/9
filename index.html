@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа № 9 — Асинхронный JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Лабораторная работа № 9</h1>
+    <p>Асинхронный JavaScript</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Задание 1. Последовательное выполнение асинхронных функций</h2>
+      <p>Ниже представлены три асинхронные функции. Каждая имитирует выполнение задачи с помощью задержки. Функции запускаются поочередно с использованием <code>await</code>.</p>
+      <button id="run-tasks">Запустить три задачи</button>
+      <p id="task-status">Задачи еще не запускались.</p>
+      <ol id="task-list">
+        <li id="task-1">Подготовка данных — ожидает выполнения</li>
+        <li id="task-2">Обработка данных — ожидает выполнения</li>
+        <li id="task-3">Сохранение результата — ожидает выполнения</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Задание 2. Получение постов с помощью Fetch API</h2>
+      <p>Нажмите кнопку, чтобы получить публикации с публичного API JSONPlaceholder. Заголовки постов будут выведены в консоль браузера, а первые десять заголовков появятся ниже.</p>
+      <button id="load-posts">Загрузить заголовки постов</button>
+      <p id="posts-status">Данные еще не загружались.</p>
+      <ul id="posts-list"></ul>
+    </section>
+
+    <section>
+      <h2>Задание 3. Получение текущего курса валют</h2>
+      <p>Данные запрашиваются с API Беларусбанка. Выберите город и нажмите кнопку получения курсов.</p>
+      <label for="city">Город:</label>
+      <select id="city">
+        <option value="Минск">Минск</option>
+        <option value="Брест">Брест</option>
+        <option value="Витебск">Витебск</option>
+        <option value="Гомель">Гомель</option>
+        <option value="Гродно">Гродно</option>
+        <option value="Могилёв">Могилёв</option>
+      </select>
+      <button id="load-rates">Получить курсы валют</button>
+      <p id="rates-status">Курсы валют еще не загружались.</p>
+      <div id="rates-result"></div>
+      <p class="note">Источник: <a href="https://belarusbank.by/ru/33139/forDevelopers" target="_blank" rel="noopener">документация API Беларусбанка</a>.</p>
+    </section>
+
+    <section>
+      <h2>Страница для вдохновения</h2>
+      <p>В качестве примера оформления использован сайт <a href="https://www.mapstd.com/" target="_blank" rel="noopener">MAPSTD</a>. Его можно использовать как источник идей для структуры и визуального оформления веб-страниц.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Лабораторная работа № 9 · Асинхронный JavaScript</p>
+  </footer>
+</body>
+</html>
